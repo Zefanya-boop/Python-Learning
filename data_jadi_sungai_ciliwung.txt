@@ -1,0 +1,4 @@
+=== LAPORAN DEBIT SUNGAI CILIWUNG ===
+Jumlah Data Valid : 10sampel
+Total Debit Sungai : 317.40m3s
+Rata-rata Debit : 31.74m3s

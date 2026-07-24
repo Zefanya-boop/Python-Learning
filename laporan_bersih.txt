@@ -1,0 +1,2 @@
+=== LAPORAN TRANSAKSI BERSIH ===
+Final Amount (Tax Included): $1100.0

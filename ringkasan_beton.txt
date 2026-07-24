@@ -1,0 +1,4 @@
+=== LAPORAN RINGKASAN UJI BETON ===
+Jumlah Data Valid : 5 sampel
+Total Kuat Tekan : 90.00 MPa
+Rata-rata Tekan : 18.00 MPa

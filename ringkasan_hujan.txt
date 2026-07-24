@@ -1,0 +1,4 @@
+=== LAPORAN RINGKASAN HUJAN HARIAN ===
+Jumlah Data Valid : 5 sampel
+Total Curah Hujan : 122.00 mm
+Rata-rata Curah : 24.40 mm

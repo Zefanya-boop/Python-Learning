@@ -1,0 +1,19 @@
+print("PIPA DATA CURAH HUJAN")
+
+with open("laporan_hujan.txt", "w") as file_kamu:
+        file_kamu.write("=== LAPORAN HUJAN BERSIH ===\n")
+
+
+def filter_curah_hujan(list_hujan):
+    for hujan in list_hujan:
+        if hujan > 0:
+            hujan_rencana = hujan * 1.1
+
+            with open("laporan_hujan.txt", "a") as file_kamu:
+                file_kamu.write(f"Curah Hujan: {hujan_rencana:.2f} mm\n")
+
+data_stasiun_a = [12.5, -99.0, 0.0, 35.2, 8.0, -99.0, 22.1]
+data_stasiun_b = [45.0, 0.0, -99.0, 15.5]
+
+filter_curah_hujan(data_stasiun_a)
+filter_curah_hujan(data_stasiun_b)

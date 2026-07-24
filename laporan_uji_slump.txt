@@ -1,0 +1,6 @@
+=== LAPORAN UJI SLUMP BETON SEGAR - BATCHING PLANT ===
+Jumlah Sampel Valid : 6 slump
+Total Nilai Slump : 606.00 mm
+Rata-rata Slump : 101.00
+Slump Minimum : 85.00
+Slump Maximum : 120.00

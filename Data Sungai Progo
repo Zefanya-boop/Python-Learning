@@ -1,0 +1,20 @@
+print("DEBIT BANJIR RENCANA SUNGAI MAGELANG")
+
+with open("laporan_debit.txt", "w") as file_kamu:
+    file_kamu.write("=== LAPORAN DEBIT RENCANA ===\n")
+
+def hitung_debit_rencana(list_debit, nama_sungai):
+    for debit in list_debit:
+        if debit > 0:
+            debit_rencana = debit * 1.2
+    
+            with open("laporan_debit.txt", "a")as file_kamu:
+                file_kamu.write(f"[{nama_sungai}] Debit Rencana: {debit_rencana:.2f} m3/s\n")
+                        
+sungai_progo = [15.4, -99.0, 22.8, 0.0, 18.5, 30.1]
+sungai_elo = [12.0, 14.5, -99.0, 16.2]
+
+hitung_debit_rencana(sungai_progo, "Sungai Progo")
+hitung_debit_rencana(sungai_elo, "Sungai Elo")
+
+print("Data debit rencana Suksesss ya")

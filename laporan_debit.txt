@@ -1,0 +1,8 @@
+=== LAPORAN DEBIT RENCANA ===
+[Sungai Progo] Debit Rencana: 18.48 m3/s
+[Sungai Progo] Debit Rencana: 27.36 m3/s
+[Sungai Progo] Debit Rencana: 22.20 m3/s
+[Sungai Progo] Debit Rencana: 36.12 m3/s
+[Sungai Elo] Debit Rencana: 14.40 m3/s
+[Sungai Elo] Debit Rencana: 17.40 m3/s
+[Sungai Elo] Debit Rencana: 19.44 m3/s

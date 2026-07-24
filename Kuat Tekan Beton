@@ -1,0 +1,18 @@
+print("=== DATA PIPE QUALITY CONTROL BETON ===")
+
+with open("laporan_lab beton.txt", "w") as file_kamu:
+    file_kamu.write("=== LAPORAN UJI TEKAN BETON FIX ===\n")
+
+def filter_mutu_beton (list_beton, nama_batch):
+    for kekuatan in list_beton:
+        if kekuatan > 0:
+            kuat_rencana = kekuatan * 0.85
+
+        with open("laporan_lab beton.txt", "a") as file_kamu:
+            file_kamu.write(f"[{nama_batch}] Kuat Tekan: {kuat_rencana:.2f} MPa\n")
+
+batch_gedung_a = [30.5, -5.0, 28.2, 0.0, 32.1, 29.8]
+batch_gedung_b = [25.0, 27.5, -99.0, 26.4]
+
+filter_mutu_beton(batch_gedung_b, "Gedung B")
+filter_mutu_beton(batch_gedung_a, "Gedung A")

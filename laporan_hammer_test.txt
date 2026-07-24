@@ -1,0 +1,6 @@
+=== LAPORAN UJI HAMMER TEST KOLOM ===
+Jumlah Sampel Valid : 6 titik
+Total Nilai Rebound : 212.00
+Rata-rata Rebound : 35.33
+Rebound Minimum : 29.00
+Rebound Maksimum : 41.50

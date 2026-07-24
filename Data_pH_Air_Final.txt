@@ -1,0 +1,5 @@
+=== LAPORAN pH AIR SUNGAI ===
+Jumlah Sampel Data Valid : 4
+Rata-rata pH : 7.40
+pH Minimum : 6.80
+pH Maksimum : 8.10

@@ -1,0 +1,12 @@
+# ==========================================
+# LOG UJI HAMMER TEST KOLOM K1 - GEDUNG A
+# ==========================================
+Titik ; Rebound_Value ; Keterangan
+T-01  ;    34.5       ; Valid
+T-02  ;   -99.0       ; Error Sensor
+T-03  ;    38.0       ; Valid
+T-04  ;     0.0       ; Miring / Rusak
+T-05  ;    32.2       ; Valid
+T-06  ;    41.5       ; Valid
+T-07  ;    36.8       ; Valid
+T-08  ;    29.0       ; Valid

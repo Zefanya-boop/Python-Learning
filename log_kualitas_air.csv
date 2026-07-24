@@ -1,0 +1,10 @@
+Station_ID,Tanggal,pH_Level,Kondisi_Sensor
+ST-01,2026-07-20,7.2,OK
+ST-02,2026-07-20,N/A,ERROR
+ST-01,2026-07-21, 6.8 ,ok
+# Pemadaman listrik di ST-03
+ST-03,2026-07-21, -2.5,OK
+ST-02,2026-07-21,,MAINTENANCE
+ST-01,2026-07-22,7.5, OK 
+ST-03,2026-07-22,8.1,oK
+ST-02,2026-07-22, 15.4 ,OK

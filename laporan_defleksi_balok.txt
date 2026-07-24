@@ -1,0 +1,6 @@
+=== LAPORAN UJI DEFLEKSI BALOK BETON ===
+Jumlah Sampel Valid : 5 data
+Defleksi Minimum : 3.25mm
+Defleksi Maksimum : 31.45mm
+Selisih Defleksi : 28.20mm
+Rata-rata Defleksi : 15.85mm

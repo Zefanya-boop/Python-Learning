@@ -1,0 +1,13 @@
+# ==========================================
+# LOG UJI SLUMP BETON SEGAR - BATCHING PLANT
+# Mutu Target: FC 30 / Slump Target: 100 mm
+# ==========================================
+Truk_ID : Nilai_Slump_mm : Status
+TM-01   :    105.0       : Valid
+TM-02   :     -99.0      : Error Sensor
+TM-03   :     95.5       : Valid
+TM-04   :      0.0       : Runtuh
+TM-05   :    110.0       : Valid
+TM-06   :     85.0       : Valid
+TM-07   :    120.0       : Valid
+TM-08   :     90.5       : Valid

@@ -1,0 +1,11 @@
+=== LAPORAN UJI TEKAN BETON FIX ===
+[Gedung B] Kuat Tekan: 21.25 MPa
+[Gedung B] Kuat Tekan: 23.38 MPa
+[Gedung B] Kuat Tekan: 23.38 MPa
+[Gedung B] Kuat Tekan: 22.44 MPa
+[Gedung A] Kuat Tekan: 25.93 MPa
+[Gedung A] Kuat Tekan: 25.93 MPa
+[Gedung A] Kuat Tekan: 23.97 MPa
+[Gedung A] Kuat Tekan: 23.97 MPa
+[Gedung A] Kuat Tekan: 27.29 MPa
+[Gedung A] Kuat Tekan: 25.33 MPa
